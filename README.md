@@ -121,10 +121,11 @@ The flow replaces the scheduled refresh in Power BI Service, so the report only 
 |---|---|---|
 | **Utilization** | Are our people using it? | Eligible staff, staff enrolled, engagement rate against a 70% target, which members used care, visits by quarter, visit reasons, how care was received |
 | **Savings & ROI** | Is this saving us money? | Membership investment, estimated savings, ROI against a 2.0x target, cost per member against an insurance benchmark, where the savings came from, top prescriptions by savings |
-<img width="871" height="439" alt="image" src="https://github.com/user-attachments/assets/f73de092-2518-445b-8489-7fd5933db7a4" />
 
- <img width="846" height="436" alt="image" src="https://github.com/user-attachments/assets/071a49fa-f6e5-4908-a1ec-88686a4dd174" />
 
+<img width="876" height="435" alt="Utilization page" src="https://github.com/user-attachments/assets/909462b0-9f07-43a1-be51-3f7a8e63d264" />
+ 
+<img width="874" height="438" alt="Savings and ROI page" src="https://github.com/user-attachments/assets/7128525a-350c-473c-8bed-faeab4f0d92f" />
 ## Limitations
 
 - All data is synthetic, so the findings show how the report works, not real client results.
