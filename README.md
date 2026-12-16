@@ -144,4 +144,4 @@ Built independently as a self-directed project. I designed and built the data mo
 
 ---
 
-Grace Kadiri · [LinkedIn](LINK-TO-YOUR-PROFILE)
+Grace Kadiri · [LinkedIn](https://www.linkedin.com/in/grace-kadiri/)
