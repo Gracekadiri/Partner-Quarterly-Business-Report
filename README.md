@@ -123,8 +123,8 @@ The flow replaces the scheduled refresh in Power BI Service, so the report only 
 | **Savings & ROI** | Is this saving us money? | Membership investment, estimated savings, ROI against a 2.0x target, cost per member against an insurance benchmark, where the savings came from, top prescriptions by savings |
 
 <img width="876" height="435" alt="Utilization page" src="https://github.com/user-attachments/assets/909462b0-9f07-43a1-be51-3f7a8e63d264" />
-<img width="835" height="435" alt="image" src="https://github.com/user-attachments/assets/a1eb8e7b-8364-49f2-a96c-bd27a989a436" />
- 
+ <img width="844" height="434" alt="image" src="https://github.com/user-attachments/assets/8041628b-fb8b-42bb-8672-d4665af4d769" />
+
 
 <img width="874" height="438" alt="Savings and ROI page" src="https://github.com/user-attachments/assets/7128525a-350c-473c-8bed-faeab4f0d92f" />
 
