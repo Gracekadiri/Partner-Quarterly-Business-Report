@@ -84,11 +84,12 @@ A scheduled Power Automate flow runs on the 5th of every month, the day after th
 2. Checks that all five partners have a row for the latest three months (15 checks).
 3. If nothing is missing, refreshes the Power BI dataset.
 4. If anything is missing, holds the refresh and emails the list of missing partner-months.
-
+   
+![Power Automate flow](docs/flow.png)
 
 **Testing:** I ran the flow on the eligibility file with Desert Sun's August row missing. It found the gap, skipped the refresh and sent this alert:
 
-
+![Alert email](docs/alert_email.png)
 
 ## Key findings (Q3 2026)
 
