@@ -78,12 +78,14 @@ The same rule is applied to **DimMember**. **DimLocation** keeps the public clin
 
 ### 4. Data completeness check
 
-A scheduled Power Automate flow runs on the 5th of every month, the day after the eligibility files arrive. It replaces the scheduled refresh in Power BI Service.
+A scheduled Power Automate flow checks the eligibility file before the report refreshes. On the 5th of every month, the day after the files arrive, the flow:
 
 1. Reads the eligibility file from Google Drive.
 2. Checks that all five partners have a row for the latest three months (15 checks).
 3. If nothing is missing, refreshes the Power BI dataset.
 4. If anything is missing, holds the refresh and emails the list of missing partner-months.
+
+The flow replaces the scheduled refresh in Power BI Service, so the report only refreshes when the data is complete.
    
 ![Power Automate flow](docs/flow.png)
 
@@ -121,6 +123,8 @@ A scheduled Power Automate flow runs on the 5th of every month, the day after th
 | **Savings & ROI** | Is this saving us money? | Membership investment, estimated savings, ROI against a 2.0x target, cost per member against an insurance benchmark, where the savings came from, top prescriptions by savings |
 
 <img width="876" height="435" alt="Utilization page" src="https://github.com/user-attachments/assets/909462b0-9f07-43a1-be51-3f7a8e63d264" />
+<img width="877" height="438" alt="image" src="https://github.com/user-attachments/assets/337dd2cf-7ab2-4fb5-8f02-0e6e97dee6b0" />
+
 
 <img width="874" height="438" alt="Savings and ROI page" src="https://github.com/user-attachments/assets/7128525a-350c-473c-8bed-faeab4f0d92f" />
 
@@ -134,7 +138,7 @@ A scheduled Power Automate flow runs on the 5th of every month, the day after th
 ```
 data/     CSV files and generate_data.py, the script that created them
 dax/      Core DAX measures and the three row-level security rules
-docs/     Report preview (PDF), the .pbix file and screenshots
+docs/     Report preview (PDF), and screenshots
 data_dictionary.md   Every KPI's calculation, source and assumptions
 ```
 
