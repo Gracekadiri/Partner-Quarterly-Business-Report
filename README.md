@@ -4,8 +4,6 @@ One Power BI report that shows five partner businesses their utilization, estima
 
 > All data is synthetic. Partner names, members and figures are fictional.
 
-![Partner QBR](docs/cover.png)
-
 **[Watch the 1-minute demo](LINK-TO-LINKEDIN-POST)**: an admin login sees all five partners; two test partner logins each see only their own.
 
 ## Problem statement
@@ -39,13 +37,6 @@ Power BI Desktop, Power BI Service, DAX, Power Automate, Google Drive, Python (s
 ### 1. Metric definitions first
 
 Before building any visuals, I wrote a [data dictionary](docs/Data%20Dictionary.pdf) covering every KPI's calculation, source and assumptions. Counts such as enrolled members are taken at quarter end, so every figure on the page adds up.
-
-| KPI | Definition |
-|---|---|
-| Estimated savings | Avoided outside care costs + lower prescription prices + included lab tests |
-| Avoided outside care costs | Each clinic visit valued at the typical cost of the care the member would otherwise have used |
-| Return on investment | Estimated savings ÷ membership investment |
-| Engagement rate | Members with at least one visit in the quarter ÷ covered members at quarter end |
 
 ### 2. Data model
 
