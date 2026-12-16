@@ -126,6 +126,7 @@ The flow replaces the scheduled refresh in Power BI Service, so the report only 
 <img width="876" height="435" alt="Utilization page" src="https://github.com/user-attachments/assets/909462b0-9f07-43a1-be51-3f7a8e63d264" />
  
 <img width="874" height="438" alt="Savings and ROI page" src="https://github.com/user-attachments/assets/7128525a-350c-473c-8bed-faeab4f0d92f" />
+
 ## Limitations
 
 - All data is synthetic, so the findings show how the report works, not real client results.
