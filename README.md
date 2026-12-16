@@ -141,10 +141,5 @@ docs/     Report preview (PDF), and screenshots
 data_dictionary.md   Every KPI's calculation, source and assumptions
 ```
 
-## About this project
-
-Built independently as a self-directed project. I designed and built the data model, DAX measures, report, row-level security and Power Automate flow. I used Claude (AI) as a guide during the build and to write the data generation script.
-
----
 
 Grace Kadiri · [LinkedIn](https://www.linkedin.com/in/grace-kadiri/)
